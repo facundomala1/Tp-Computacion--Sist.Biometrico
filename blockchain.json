@@ -1,0 +1,1202 @@
+[
+  {
+    "timestamp": "2025-08-29T22:07:38+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 65.0,
+        "desv": 0.0
+      },
+      "presion": {
+        "media": 152.0,
+        "desv": 0.0
+      },
+      "oxigeno": {
+        "media": 93.0,
+        "desv": 0.0
+      }
+    },
+    "alerta": false,
+    "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "hash": "8913a10651a9cbef5a8852ffc01378d1b1fec48d3715a39ec03c161cf0ae0d0a"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:39+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 68.5,
+        "desv": 3.5
+      },
+      "presion": {
+        "media": 140.5,
+        "desv": 11.5
+      },
+      "oxigeno": {
+        "media": 96.0,
+        "desv": 3.0
+      }
+    },
+    "alerta": false,
+    "prev_hash": "8913a10651a9cbef5a8852ffc01378d1b1fec48d3715a39ec03c161cf0ae0d0a",
+    "hash": "533cc8ee1546304d758cc5fbf849600cc72316b09adc4c91eb54368e2316ab1f"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:40+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 84.66666666666667,
+        "desv": 23.041026211713937
+      },
+      "presion": {
+        "media": 150.0,
+        "desv": 16.391054470858997
+      },
+      "oxigeno": {
+        "media": 95.0,
+        "desv": 2.8284271247461903
+      }
+    },
+    "alerta": false,
+    "prev_hash": "533cc8ee1546304d758cc5fbf849600cc72316b09adc4c91eb54368e2316ab1f",
+    "hash": "b8b6520727930003fa51ddc96b7d33266c7510485c784020cb0a00a27997086d"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:41+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 106.25,
+        "desv": 42.37555309373554
+      },
+      "presion": {
+        "media": 154.75,
+        "desv": 16.406934509529805
+      },
+      "oxigeno": {
+        "media": 95.75,
+        "desv": 2.7726341266023544
+      }
+    },
+    "alerta": false,
+    "prev_hash": "b8b6520727930003fa51ddc96b7d33266c7510485c784020cb0a00a27997086d",
+    "hash": "a38d715f9e2108c89190a39493d339c41dc2df08ac818435f8c16e9c482ddd97"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:42+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 105.8,
+        "desv": 37.912530909977505
+      },
+      "presion": {
+        "media": 146.6,
+        "desv": 21.932624102008404
+      },
+      "oxigeno": {
+        "media": 95.6,
+        "desv": 2.4979991993593593
+      }
+    },
+    "alerta": false,
+    "prev_hash": "a38d715f9e2108c89190a39493d339c41dc2df08ac818435f8c16e9c482ddd97",
+    "hash": "1ae8342a2e2be160bda6f486a353cbc16993f01bc397a9bc65226e02fc93ad17"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:43+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 116.0,
+        "desv": 41.44876355212541
+      },
+      "presion": {
+        "media": 149.33333333333334,
+        "desv": 20.933757957476775
+      },
+      "oxigeno": {
+        "media": 96.16666666666667,
+        "desv": 2.6087459737497545
+      }
+    },
+    "alerta": false,
+    "prev_hash": "1ae8342a2e2be160bda6f486a353cbc16993f01bc397a9bc65226e02fc93ad17",
+    "hash": "bf1af1440984c587176889baa30c9f70df67da5a0f09978b65583eb5c063225f"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:44+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 110.14285714285714,
+        "desv": 40.968380041994656
+      },
+      "presion": {
+        "media": 151.14285714285714,
+        "desv": 19.88128029384549
+      },
+      "oxigeno": {
+        "media": 95.57142857142857,
+        "desv": 2.821202522590214
+      }
+    },
+    "alerta": false,
+    "prev_hash": "bf1af1440984c587176889baa30c9f70df67da5a0f09978b65583eb5c063225f",
+    "hash": "3505b8d7012d4268ce3fc4ed26fd18a3dff41c730dd193d2005b006b76264d0a"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:45+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 117.25,
+        "desv": 42.68708821177664
+      },
+      "presion": {
+        "media": 153.0,
+        "desv": 19.235384061671343
+      },
+      "oxigeno": {
+        "media": 95.5,
+        "desv": 2.6457513110645907
+      }
+    },
+    "alerta": false,
+    "prev_hash": "3505b8d7012d4268ce3fc4ed26fd18a3dff41c730dd193d2005b006b76264d0a",
+    "hash": "b841c1cdaa460c3400e91648944a671f137ce8fa0d6170fe52f8fe3fdc2d032e"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:46+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 121.0,
+        "desv": 41.61997383735629
+      },
+      "presion": {
+        "media": 150.88888888888889,
+        "desv": 19.093014688009415
+      },
+      "oxigeno": {
+        "media": 95.33333333333333,
+        "desv": 2.5385910352879693
+      }
+    },
+    "alerta": false,
+    "prev_hash": "b841c1cdaa460c3400e91648944a671f137ce8fa0d6170fe52f8fe3fdc2d032e",
+    "hash": "ed19f7483342f404639f60e33ae50d5c21724ace3774457f5feab520c3c2eb89"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:47+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 121.7,
+        "desv": 39.53997976731905
+      },
+      "presion": {
+        "media": 150.8,
+        "desv": 18.1151869987588
+      },
+      "oxigeno": {
+        "media": 95.4,
+        "desv": 2.416609194718914
+      }
+    },
+    "alerta": false,
+    "prev_hash": "ed19f7483342f404639f60e33ae50d5c21724ace3774457f5feab520c3c2eb89",
+    "hash": "89a25dde58baef6eb4cde42cf6a252aa7ae129f67668b38f9b202ad7fc630bd6"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:48+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.27272727272727,
+        "desv": 37.969104447721485
+      },
+      "presion": {
+        "media": 148.0909090909091,
+        "desv": 19.280015774486877
+      },
+      "oxigeno": {
+        "media": 95.72727272727273,
+        "desv": 2.525898907172692
+      }
+    },
+    "alerta": false,
+    "prev_hash": "89a25dde58baef6eb4cde42cf6a252aa7ae129f67668b38f9b202ad7fc630bd6",
+    "hash": "f7aae8ae02e7efc477184d283a545a1c183657d4154b263083a9ad79014c7da2"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:49+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.33333333333333,
+        "desv": 36.353205574688396
+      },
+      "presion": {
+        "media": 148.25,
+        "desv": 18.466749398129963
+      },
+      "oxigeno": {
+        "media": 95.5,
+        "desv": 2.533114025595111
+      }
+    },
+    "alerta": false,
+    "prev_hash": "f7aae8ae02e7efc477184d283a545a1c183657d4154b263083a9ad79014c7da2",
+    "hash": "20f70fa8d241784de01e0c15f58a1d4b7eb94a803ddf24b671c7fe2e0c1fce03"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:50+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 123.46153846153847,
+        "desv": 36.56946053453595
+      },
+      "presion": {
+        "media": 147.23076923076923,
+        "desv": 18.09017517521106
+      },
+      "oxigeno": {
+        "media": 95.6923076923077,
+        "desv": 2.5232645333625734
+      }
+    },
+    "alerta": false,
+    "prev_hash": "20f70fa8d241784de01e0c15f58a1d4b7eb94a803ddf24b671c7fe2e0c1fce03",
+    "hash": "e43baf4ca295f8b97351180648693744b341328667e176c1d694c5cc4aa70bd9"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:51+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 122.0,
+        "desv": 35.631045852899526
+      },
+      "presion": {
+        "media": 148.07142857142858,
+        "desv": 17.693680412243587
+      },
+      "oxigeno": {
+        "media": 95.85714285714286,
+        "desv": 2.503059352562176
+      }
+    },
+    "alerta": false,
+    "prev_hash": "e43baf4ca295f8b97351180648693744b341328667e176c1d694c5cc4aa70bd9",
+    "hash": "48872b0e357813703a7eea7f95cfa5d9c36409480fcfe5fc8d061529aaabede0"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:52+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.46666666666667,
+        "desv": 34.8976917415592
+      },
+      "presion": {
+        "media": 147.53333333333333,
+        "desv": 17.211882200645253
+      },
+      "oxigeno": {
+        "media": 96.13333333333334,
+        "desv": 2.6297443897754693
+      }
+    },
+    "alerta": false,
+    "prev_hash": "48872b0e357813703a7eea7f95cfa5d9c36409480fcfe5fc8d061529aaabede0",
+    "hash": "e93dbb34d0ca090508a8fc02d7dda9fe15c7c9f26f6afc774f75de700943046c"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:53+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 118.375,
+        "desv": 34.747077215213366
+      },
+      "presion": {
+        "media": 148.75,
+        "desv": 17.318703762117995
+      },
+      "oxigeno": {
+        "media": 96.1875,
+        "desv": 2.554866679496212
+      }
+    },
+    "alerta": false,
+    "prev_hash": "e93dbb34d0ca090508a8fc02d7dda9fe15c7c9f26f6afc774f75de700943046c",
+    "hash": "6dfbf9658a34699c3c21a7d6be45ddd6dcc94cfb1281807e3c0904657c37d034"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:54+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 119.3529411764706,
+        "desv": 33.93582382097574
+      },
+      "presion": {
+        "media": 146.7058823529412,
+        "desv": 18.68552351226306
+      },
+      "oxigeno": {
+        "media": 96.11764705882354,
+        "desv": 2.4942841231899044
+      }
+    },
+    "alerta": false,
+    "prev_hash": "6dfbf9658a34699c3c21a7d6be45ddd6dcc94cfb1281807e3c0904657c37d034",
+    "hash": "c7602129972404aa6ba6149974a0ac723dfab49cce4ac9ccb93ea0bfc9fedf3f"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:55+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 117.61111111111111,
+        "desv": 33.7525947790831
+      },
+      "presion": {
+        "media": 144.72222222222223,
+        "desv": 19.915949932865242
+      },
+      "oxigeno": {
+        "media": 96.33333333333333,
+        "desv": 2.581988897471611
+      }
+    },
+    "alerta": false,
+    "prev_hash": "c7602129972404aa6ba6149974a0ac723dfab49cce4ac9ccb93ea0bfc9fedf3f",
+    "hash": "e5d1c731bbcd5b94d10e46e7d596904ab78a944bc18fb1d747cce57dc42c9622"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:56+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.0,
+        "desv": 34.38022687534217
+      },
+      "presion": {
+        "media": 145.1578947368421,
+        "desv": 19.47268845249333
+      },
+      "oxigeno": {
+        "media": 96.26315789473684,
+        "desv": 2.530697953720275
+      }
+    },
+    "alerta": false,
+    "prev_hash": "e5d1c731bbcd5b94d10e46e7d596904ab78a944bc18fb1d747cce57dc42c9622",
+    "hash": "7c45f8604ed1f4c8173efb741c15906904769a5c5edaf44ed62d9a411b085118"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:57+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 119.45,
+        "desv": 33.59534938053182
+      },
+      "presion": {
+        "media": 143.85,
+        "desv": 19.817353506459938
+      },
+      "oxigeno": {
+        "media": 95.95,
+        "desv": 2.8191310718020897
+      }
+    },
+    "alerta": false,
+    "prev_hash": "7c45f8604ed1f4c8173efb741c15906904769a5c5edaf44ed62d9a411b085118",
+    "hash": "e502202fe2dc1f0968e8dd4c6a1bfa94b35f55b2f13ec338645fb05ad24e0ded"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:58+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 117.47619047619048,
+        "desv": 33.953215778155744
+      },
+      "presion": {
+        "media": 145.0,
+        "desv": 20.011901220928273
+      },
+      "oxigeno": {
+        "media": 95.76190476190476,
+        "desv": 2.8769157079987075
+      }
+    },
+    "alerta": false,
+    "prev_hash": "e502202fe2dc1f0968e8dd4c6a1bfa94b35f55b2f13ec338645fb05ad24e0ded",
+    "hash": "a37c19ba356bae5440c1d7a1521a400e3718562b2c7a097077e43de4957e2b37"
+  },
+  {
+    "timestamp": "2025-08-29T22:07:59+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.0,
+        "desv": 35.130923958555634
+      },
+      "presion": {
+        "media": 145.36363636363637,
+        "desv": 19.622680417742618
+      },
+      "oxigeno": {
+        "media": 95.54545454545455,
+        "desv": 2.9806538746827274
+      }
+    },
+    "alerta": false,
+    "prev_hash": "a37c19ba356bae5440c1d7a1521a400e3718562b2c7a097077e43de4957e2b37",
+    "hash": "8830d5137436bf23a846c9fa9769b2bcf9354e1a05e9f93f0d7f8e5e07cca541"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:00+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 118.69565217391305,
+        "desv": 34.89915257798713
+      },
+      "presion": {
+        "media": 146.6086956521739,
+        "desv": 20.060211820882568
+      },
+      "oxigeno": {
+        "media": 95.30434782608695,
+        "desv": 3.1268094950200354
+      }
+    },
+    "alerta": false,
+    "prev_hash": "8830d5137436bf23a846c9fa9769b2bcf9354e1a05e9f93f0d7f8e5e07cca541",
+    "hash": "13b3508a431ab5c488c01bad727d4b5778809e86e5d2fb74087a0fe90bd79fc1"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:01+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 119.70833333333333,
+        "desv": 34.5078241932979
+      },
+      "presion": {
+        "media": 146.75,
+        "desv": 19.649533497431094
+      },
+      "oxigeno": {
+        "media": 95.16666666666667,
+        "desv": 3.131382371342656
+      }
+    },
+    "alerta": false,
+    "prev_hash": "13b3508a431ab5c488c01bad727d4b5778809e86e5d2fb74087a0fe90bd79fc1",
+    "hash": "412320b8e8ed8bfd62bf0d099aa32f9a161478f5e15149316d2739a044da43e7"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:02+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.88,
+        "desv": 34.294396043668705
+      },
+      "presion": {
+        "media": 147.92,
+        "desv": 20.087647945939317
+      },
+      "oxigeno": {
+        "media": 95.24,
+        "desv": 3.089077532209252
+      }
+    },
+    "alerta": false,
+    "prev_hash": "412320b8e8ed8bfd62bf0d099aa32f9a161478f5e15149316d2739a044da43e7",
+    "hash": "a27de27ca18f47f53ad15952c3372743b550512fafd5349cacefa3e0365ff3d7"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:03+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 119.46153846153847,
+        "desv": 34.368177106636544
+      },
+      "presion": {
+        "media": 148.07692307692307,
+        "desv": 19.713180044214614
+      },
+      "oxigeno": {
+        "media": 95.23076923076923,
+        "desv": 3.0294413334638794
+      }
+    },
+    "alerta": false,
+    "prev_hash": "a27de27ca18f47f53ad15952c3372743b550512fafd5349cacefa3e0365ff3d7",
+    "hash": "89bf1fe22bf426c5c56d36a5ad3e176e3df89a48e815c5b55640a325a09b1e86"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:04+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.62962962962963,
+        "desv": 34.24762565238339
+      },
+      "presion": {
+        "media": 148.07407407407408,
+        "desv": 19.344682350810835
+      },
+      "oxigeno": {
+        "media": 95.07407407407408,
+        "desv": 3.078310334100763
+      }
+    },
+    "alerta": false,
+    "prev_hash": "89bf1fe22bf426c5c56d36a5ad3e176e3df89a48e815c5b55640a325a09b1e86",
+    "hash": "4b0d3f9cdfdf7aabfc1b07128b1965d4aee204dc5122084c68a807b9260a326d"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:05+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.89285714285714,
+        "desv": 33.65830324824798
+      },
+      "presion": {
+        "media": 148.28571428571428,
+        "desv": 19.02790646628777
+      },
+      "oxigeno": {
+        "media": 95.07142857142857,
+        "desv": 3.0228719956426895
+      }
+    },
+    "alerta": false,
+    "prev_hash": "4b0d3f9cdfdf7aabfc1b07128b1965d4aee204dc5122084c68a807b9260a326d",
+    "hash": "bf5c72ececbfabad6c82906ff3764e536e17d36fb060786cf6fa3daf5d0c370b"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:06+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 118.93103448275862,
+        "desv": 34.66383490980164
+      },
+      "presion": {
+        "media": 148.6551724137931,
+        "desv": 18.79889186401957
+      },
+      "oxigeno": {
+        "media": 95.20689655172414,
+        "desv": 3.0555693678449267
+      }
+    },
+    "alerta": false,
+    "prev_hash": "bf5c72ececbfabad6c82906ff3764e536e17d36fb060786cf6fa3daf5d0c370b",
+    "hash": "8ba752bb3585f530235fe963b6c976cc6d5ee2aaa973fd79d3e96151430aaf5a"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:07+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.66666666666667,
+        "desv": 35.339622081862856
+      },
+      "presion": {
+        "media": 148.36666666666667,
+        "desv": 18.548105623546093
+      },
+      "oxigeno": {
+        "media": 95.06666666666666,
+        "desv": 3.0976693747970514
+      }
+    },
+    "alerta": false,
+    "prev_hash": "8ba752bb3585f530235fe963b6c976cc6d5ee2aaa973fd79d3e96151430aaf5a",
+    "hash": "4dde18d53866f4c74f721261333011038a35c5cfec3957584fb124fb8ec357f7"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:08+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.43333333333334,
+        "desv": 35.227530269504975
+      },
+      "presion": {
+        "media": 148.33333333333334,
+        "desv": 18.542443803938635
+      },
+      "oxigeno": {
+        "media": 95.23333333333333,
+        "desv": 3.116443842302027
+      }
+    },
+    "alerta": false,
+    "prev_hash": "4dde18d53866f4c74f721261333011038a35c5cfec3957584fb124fb8ec357f7",
+    "hash": "37a545c2c890c740f384cdedf8a9f746d8f2ce8953dd5928f7c9e2a167fa2de8"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:09+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.43333333333334,
+        "desv": 34.13374023194971
+      },
+      "presion": {
+        "media": 148.23333333333332,
+        "desv": 18.6541922604247
+      },
+      "oxigeno": {
+        "media": 94.96666666666667,
+        "desv": 3.1249888888691357
+      }
+    },
+    "alerta": false,
+    "prev_hash": "37a545c2c890c740f384cdedf8a9f746d8f2ce8953dd5928f7c9e2a167fa2de8",
+    "hash": "95d78ec0c18e51605015ca18c1c14c5d286c410b9a3c81faa2257fb543cf9dff"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:10+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 127.06666666666666,
+        "desv": 34.85583005594457
+      },
+      "presion": {
+        "media": 146.43333333333334,
+        "desv": 19.161912453846796
+      },
+      "oxigeno": {
+        "media": 95.13333333333334,
+        "desv": 3.148897514298545
+      }
+    },
+    "alerta": false,
+    "prev_hash": "95d78ec0c18e51605015ca18c1c14c5d286c410b9a3c81faa2257fb543cf9dff",
+    "hash": "378bcc6af46f8d51a77d86fde13d593cd69e09260c6c6dd52ee9a1effc879d09"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:11+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.2,
+        "desv": 33.94053623618814
+      },
+      "presion": {
+        "media": 146.4,
+        "desv": 19.12345854354454
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.1235663378046996
+      }
+    },
+    "alerta": false,
+    "prev_hash": "378bcc6af46f8d51a77d86fde13d593cd69e09260c6c6dd52ee9a1effc879d09",
+    "hash": "8ae89b9bc5c99eca0ddf2db12a8ce6ef839c847daab577e010ddb5be317bcff8"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:12+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.26666666666667,
+        "desv": 33.90077023051575
+      },
+      "presion": {
+        "media": 147.23333333333332,
+        "desv": 18.21662854524831
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.1235663378046996
+      }
+    },
+    "alerta": false,
+    "prev_hash": "8ae89b9bc5c99eca0ddf2db12a8ce6ef839c847daab577e010ddb5be317bcff8",
+    "hash": "8bc9e9f3d1280bd7aafff44b8a3cee600e3d88456cf07d8bd10b33cafa4a4740"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:13+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.56666666666666,
+        "desv": 33.24222549041438
+      },
+      "presion": {
+        "media": 147.33333333333334,
+        "desv": 18.310895360109754
+      },
+      "oxigeno": {
+        "media": 94.96666666666667,
+        "desv": 3.0384572108591925
+      }
+    },
+    "alerta": false,
+    "prev_hash": "8bc9e9f3d1280bd7aafff44b8a3cee600e3d88456cf07d8bd10b33cafa4a4740",
+    "hash": "38a1225a691858e5ef1451661e1e2a89f400a2a5ae9051b3f09f60eefe3bbbe6"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:14+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.53333333333333,
+        "desv": 33.292374836022475
+      },
+      "presion": {
+        "media": 146.93333333333334,
+        "desv": 18.116168346412426
+      },
+      "oxigeno": {
+        "media": 95.16666666666667,
+        "desv": 3.034065845619629
+      }
+    },
+    "alerta": false,
+    "prev_hash": "38a1225a691858e5ef1451661e1e2a89f400a2a5ae9051b3f09f60eefe3bbbe6",
+    "hash": "6e71d6c860aeab8ffc7d30da8aac7cce2c878578cb4f26308f4bed179f204b95"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:15+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 122.06666666666666,
+        "desv": 32.792207746488934
+      },
+      "presion": {
+        "media": 146.33333333333334,
+        "desv": 17.76951196728699
+      },
+      "oxigeno": {
+        "media": 95.03333333333333,
+        "desv": 3.124988888869136
+      }
+    },
+    "alerta": false,
+    "prev_hash": "6e71d6c860aeab8ffc7d30da8aac7cce2c878578cb4f26308f4bed179f204b95",
+    "hash": "3c4f3cc8e588098d0eb72d8822b12d7ad51b7244cdbba0ddf61fdf9dda4b2455"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:16+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 121.5,
+        "desv": 32.43223704896102
+      },
+      "presion": {
+        "media": 145.93333333333334,
+        "desv": 18.173118120515866
+      },
+      "oxigeno": {
+        "media": 95.06666666666666,
+        "desv": 3.1191166840772233
+      }
+    },
+    "alerta": false,
+    "prev_hash": "3c4f3cc8e588098d0eb72d8822b12d7ad51b7244cdbba0ddf61fdf9dda4b2455",
+    "hash": "a978c4f8e9221698525b077ad3bd067221d8818aee6515f6f8ba3c79d42dc502"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:17+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.63333333333334,
+        "desv": 32.59394967713418
+      },
+      "presion": {
+        "media": 146.76666666666668,
+        "desv": 18.899176936811
+      },
+      "oxigeno": {
+        "media": 95.03333333333333,
+        "desv": 3.114303917232371
+      }
+    },
+    "alerta": false,
+    "prev_hash": "a978c4f8e9221698525b077ad3bd067221d8818aee6515f6f8ba3c79d42dc502",
+    "hash": "90088d465eac1abd0fd5c81e4cdc488f31e6c1bcb8ab87bfbf88204374864258"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:18+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 122.53333333333333,
+        "desv": 33.33839961499185
+      },
+      "presion": {
+        "media": 146.83333333333334,
+        "desv": 18.811491759619233
+      },
+      "oxigeno": {
+        "media": 94.93333333333334,
+        "desv": 3.0324174441451093
+      }
+    },
+    "alerta": false,
+    "prev_hash": "90088d465eac1abd0fd5c81e4cdc488f31e6c1bcb8ab87bfbf88204374864258",
+    "hash": "d2cf2a4ebdb01b25a2a0d3fbfe02bb338916cd53e92267cf92ef23b591a89400"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:19+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 121.63333333333334,
+        "desv": 33.72979230426551
+      },
+      "presion": {
+        "media": 145.76666666666668,
+        "desv": 19.496466916398525
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.0588668926036426
+      }
+    },
+    "alerta": false,
+    "prev_hash": "d2cf2a4ebdb01b25a2a0d3fbfe02bb338916cd53e92267cf92ef23b591a89400",
+    "hash": "2c820742aa9fd48d70a44a8f973a3a5bc42daf28bd82055e44101e55c8c6be67"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:20+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.8,
+        "desv": 33.04885272844833
+      },
+      "presion": {
+        "media": 145.33333333333334,
+        "desv": 19.871811414385174
+      },
+      "oxigeno": {
+        "media": 95.06666666666666,
+        "desv": 3.0324174441451097
+      }
+    },
+    "alerta": false,
+    "prev_hash": "2c820742aa9fd48d70a44a8f973a3a5bc42daf28bd82055e44101e55c8c6be67",
+    "hash": "4937cdccdabe790222a33a0099f87c7d1503d41d4d02988d09117afe6911d5c8"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:21+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.06666666666666,
+        "desv": 33.67386061753076
+      },
+      "presion": {
+        "media": 145.53333333333333,
+        "desv": 20.03785306752087
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.0697448319580785
+      }
+    },
+    "alerta": false,
+    "prev_hash": "4937cdccdabe790222a33a0099f87c7d1503d41d4d02988d09117afe6911d5c8",
+    "hash": "f7768d33bf28ba1bf157dce707188381c4d7eb582764c3b4943491a113500c6f"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:22+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 120.96666666666667,
+        "desv": 33.45891344453506
+      },
+      "presion": {
+        "media": 144.93333333333334,
+        "desv": 20.45960790327018
+      },
+      "oxigeno": {
+        "media": 95.0,
+        "desv": 2.9552213679068666
+      }
+    },
+    "alerta": false,
+    "prev_hash": "f7768d33bf28ba1bf157dce707188381c4d7eb582764c3b4943491a113500c6f",
+    "hash": "3aa5c89135b05d2b9b655efec22cbed5c59a6cb0849d01c44c023b1612f70e7a"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:23+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 123.03333333333333,
+        "desv": 33.2109252438946
+      },
+      "presion": {
+        "media": 144.73333333333332,
+        "desv": 20.271381030627612
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.0697448319580785
+      }
+    },
+    "alerta": false,
+    "prev_hash": "3aa5c89135b05d2b9b655efec22cbed5c59a6cb0849d01c44c023b1612f70e7a",
+    "hash": "d3ddb4472bd50a32e7c59841c0350561c4b88b06d8f2d8372f7cb9a4b23ab29c"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:24+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 123.7,
+        "desv": 33.64238398211399
+      },
+      "presion": {
+        "media": 144.86666666666667,
+        "desv": 20.08105796239055
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.0697448319580785
+      }
+    },
+    "alerta": false,
+    "prev_hash": "d3ddb4472bd50a32e7c59841c0350561c4b88b06d8f2d8372f7cb9a4b23ab29c",
+    "hash": "793a0227e1ec42ed4cdc963579ccea22dcdae61fb760e1ddb9a0cc9e2865d586"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:25+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.36666666666666,
+        "desv": 33.12248313289462
+      },
+      "presion": {
+        "media": 146.63333333333333,
+        "desv": 19.3416361481879
+      },
+      "oxigeno": {
+        "media": 94.76666666666667,
+        "desv": 3.062497165531568
+      }
+    },
+    "alerta": false,
+    "prev_hash": "793a0227e1ec42ed4cdc963579ccea22dcdae61fb760e1ddb9a0cc9e2865d586",
+    "hash": "44ca82ac90f62122ef770755c8e41e66d7e734130cd0b08d85094c217864f542"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:26+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 123.66666666666667,
+        "desv": 32.51495382469768
+      },
+      "presion": {
+        "media": 146.9,
+        "desv": 19.482214110995358
+      },
+      "oxigeno": {
+        "media": 94.6,
+        "desv": 3.179098404684364
+      }
+    },
+    "alerta": false,
+    "prev_hash": "44ca82ac90f62122ef770755c8e41e66d7e734130cd0b08d85094c217864f542",
+    "hash": "6f5268ec8b4e127d88b0658a43c96aa68761f839070014f3bcc349bd631ba4ee"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:27+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.9,
+        "desv": 32.63673799059377
+      },
+      "presion": {
+        "media": 148.13333333333333,
+        "desv": 18.837433182068327
+      },
+      "oxigeno": {
+        "media": 94.76666666666667,
+        "desv": 3.062497165531568
+      }
+    },
+    "alerta": false,
+    "prev_hash": "6f5268ec8b4e127d88b0658a43c96aa68761f839070014f3bcc349bd631ba4ee",
+    "hash": "228362ddd9bdde2970505e62b900841af497be08b4dec45123c9d0e9ed62293a"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:28+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.96666666666667,
+        "desv": 31.592703095634107
+      },
+      "presion": {
+        "media": 147.9,
+        "desv": 18.632140689321417
+      },
+      "oxigeno": {
+        "media": 95.03333333333333,
+        "desv": 3.1568268174791525
+      }
+    },
+    "alerta": false,
+    "prev_hash": "228362ddd9bdde2970505e62b900841af497be08b4dec45123c9d0e9ed62293a",
+    "hash": "12b46fc45af0af8df567baa509773d73c09d6be5072a0491d282a3e3c5a4544a"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:29+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 123.7,
+        "desv": 30.559395718283874
+      },
+      "presion": {
+        "media": 147.4,
+        "desv": 18.68974763517867
+      },
+      "oxigeno": {
+        "media": 95.1,
+        "desv": 3.0913858812297543
+      }
+    },
+    "alerta": false,
+    "prev_hash": "12b46fc45af0af8df567baa509773d73c09d6be5072a0491d282a3e3c5a4544a",
+    "hash": "09c99d322ef989a77e455c7827dd42cfde7180da969582190311236fb2872a2d"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:30+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.1,
+        "desv": 30.191996732025967
+      },
+      "presion": {
+        "media": 146.4,
+        "desv": 18.03071453566571
+      },
+      "oxigeno": {
+        "media": 95.43333333333334,
+        "desv": 3.0624971655315685
+      }
+    },
+    "alerta": false,
+    "prev_hash": "09c99d322ef989a77e455c7827dd42cfde7180da969582190311236fb2872a2d",
+    "hash": "853baf5150f5fb5d2346c37afe891bb119afc9af653d42ef29aea0a74d4d7676"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:31+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 122.6,
+        "desv": 30.333260073171605
+      },
+      "presion": {
+        "media": 146.0,
+        "desv": 18.0794542690499
+      },
+      "oxigeno": {
+        "media": 95.53333333333333,
+        "desv": 2.997035572398536
+      }
+    },
+    "alerta": false,
+    "prev_hash": "853baf5150f5fb5d2346c37afe891bb119afc9af653d42ef29aea0a74d4d7676",
+    "hash": "83dfecaf139895cbb219630b256d9970a70833eafdd5baa8596ae5481ad1f76e"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:32+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 122.43333333333334,
+        "desv": 30.20119570848516
+      },
+      "presion": {
+        "media": 143.9,
+        "desv": 18.131648206014443
+      },
+      "oxigeno": {
+        "media": 95.36666666666666,
+        "desv": 3.049407957110509
+      }
+    },
+    "alerta": false,
+    "prev_hash": "83dfecaf139895cbb219630b256d9970a70833eafdd5baa8596ae5481ad1f76e",
+    "hash": "6e8998fb94c317467767f3d33d5c5c3ac1b0d580704170962bd495f7b3d8a883"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:33+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 124.26666666666667,
+        "desv": 29.473076225976524
+      },
+      "presion": {
+        "media": 143.06666666666666,
+        "desv": 18.313807784170816
+      },
+      "oxigeno": {
+        "media": 95.4,
+        "desv": 3.050682983639347
+      }
+    },
+    "alerta": false,
+    "prev_hash": "6e8998fb94c317467767f3d33d5c5c3ac1b0d580704170962bd495f7b3d8a883",
+    "hash": "6d4e77d3f44606f5c0a84ee98b434ef3a80c56675b632e07fd1b66bba8b64f13"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:34+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 121.56666666666666,
+        "desv": 30.589413564536052
+      },
+      "presion": {
+        "media": 142.0,
+        "desv": 18.917364157478882
+      },
+      "oxigeno": {
+        "media": 95.7,
+        "desv": 3.0457620830699605
+      }
+    },
+    "alerta": false,
+    "prev_hash": "6d4e77d3f44606f5c0a84ee98b434ef3a80c56675b632e07fd1b66bba8b64f13",
+    "hash": "78a2520f1a49f4abd000311200bfa021bea11231fe9c087c153dbebabef3416a"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:35+00:00",
+    "datos": {
+      "oxigeno": {
+        "media": 95.83333333333333,
+        "desv": 3.0992830712207553
+      },
+      "frecuencia": {
+        "media": 122.26666666666667,
+        "desv": 30.96657696434801
+      },
+      "presion": {
+        "media": 141.56666666666666,
+        "desv": 18.785958112968906
+      }
+    },
+    "alerta": false,
+    "prev_hash": "78a2520f1a49f4abd000311200bfa021bea11231fe9c087c153dbebabef3416a",
+    "hash": "34ab57985680b3f40ca6fc41b34775e32255683e23c1197c29e33d3850153226"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:36+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.96666666666667,
+        "desv": 30.409958164317747
+      },
+      "presion": {
+        "media": 141.3,
+        "desv": 18.592381952473616
+      },
+      "oxigeno": {
+        "media": 95.6,
+        "desv": 3.1155523854794462
+      }
+    },
+    "alerta": false,
+    "prev_hash": "34ab57985680b3f40ca6fc41b34775e32255683e23c1197c29e33d3850153226",
+    "hash": "2ff5f9dcf2a55a49d4f30401728916e0066ab40aaf74d4d2e2942af27079270d"
+  },
+  {
+    "timestamp": "2025-08-29T22:08:37+00:00",
+    "datos": {
+      "frecuencia": {
+        "media": 125.3,
+        "desv": 29.624483117853718
+      },
+      "presion": {
+        "media": 142.5,
+        "desv": 19.603996191253117
+      },
+      "oxigeno": {
+        "media": 95.7,
+        "desv": 3.0127506811328857
+      }
+    },
+    "alerta": false,
+    "prev_hash": "2ff5f9dcf2a55a49d4f30401728916e0066ab40aaf74d4d2e2942af27079270d",
+    "hash": "a7cccd6600cd35573ac17fe4194c00cfef760d35dfb6e7940d5296bb10c8903c"
+  }
+]

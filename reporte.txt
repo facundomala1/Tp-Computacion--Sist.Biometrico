@@ -1,0 +1,11 @@
+REPORTE DE CADENA BIOMÉTRICA
+============================
+
+Total de bloques: 60
+Bloques con alerta: 0
+Bloques corruptos: 0 -> (cadena íntegra)
+
+Promedios globales (sobre 'media' por bloque):
+ - Frecuencia (lpm): 118.66
+ - Presión sistólica (mmHg): 146.87
+ - Oxígeno (%): 95.35
